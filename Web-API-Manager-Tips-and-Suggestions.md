@@ -4,8 +4,8 @@ Useful Page Configurations
 
 Youtube
 ---
-Use aggressive mode, *but enable `CSSOM View Module`, `File API`, `Fullscreen API`, `HTML: Web Storage` and `Media Source Extensions`
+Use aggressive mode, *but enable `CSSOM View Module`, `File API`, `Fullscreen API`, `HTML: Web Storage` and `Media Source Extensions` (thanks @jawz101 !)
 
 Reddit
 ---
-Use aggressive mode, *but enable*  `Selection API`
+Use aggressive mode, *but enable*  `Selection API` (thanks @jawz101 !)
