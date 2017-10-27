@@ -13,3 +13,5 @@ Use aggressive mode, *but enable*  `Selection API` (thanks @jawz101!)
 Facebook
 ---
 Use aggressive mode, *but enable*  `HTML: Channel Messaging`, `HTML: Web Storage`, `Selection API`
+
+*This add-on will not function if Firefox about:config pref privacy.firstparty.isolate is set to true
