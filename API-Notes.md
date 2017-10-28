@@ -1,5 +1,5 @@
 
-|GENERAL|DESCRIPTION|POPULAR SITE|about:config pref|
+|GENERAL|DESCRIPTION|BREAKAGE|about:config pref|
 |---|---|---|---|
 |Console API||||
 |CSS Conditional Rules Module Level 3||||
@@ -40,7 +40,7 @@
 |WebRTC 1.0: Real-time Communication Between Browser|||media.peerconnection.enabled|
 |XMLHttpRequest||||
 
-|PERSISTENCE/ACTIVE CONNECTIONS|DESCRIPTION|POPULAR SITE|about:config pref|
+|PERSISTENCE/ACTIVE CONNECTIONS|DESCRIPTION|BREAKAGE|about:config pref|
 |---|---|---|---|
 |Beacon|||beacon.enabled|
 |HTML: Broadcasting||||
@@ -51,7 +51,7 @@
 |Service Workers|||dom.serviceWorkers.enabled|
 |Web Notifications|||dom.webnotifications.enabled|
 
-|AUDIO/VISUAL/DRM|DESCRIPTION|POPULAR SITE|about:config pref|
+|AUDIO/VISUAL/DRM|DESCRIPTION|BREAKAGE|about:config pref|
 |---|---|---|---|
 |Encoding||||
 |Encrypted Media Extensions|||media.eme.enabled|
@@ -64,7 +64,7 @@
 |WebGL Specification|||webgl.disabled|
 |WebVTT: The Web Video Text Tracks Format|||media.webvtt.enabled (old pref)|
 
-|PHYSICAL ENVIRONMENT|DESCRIPTION|POPULAR SITE|about:config pref|
+|PHYSICAL ENVIRONMENT|DESCRIPTION|BREAKAGE|about:config pref|
 |---|---|---|---|
 |Ambient Light Sensor API|||device.sensors.enabled|
 |Battery Status API|||dom.battery.enabled|
@@ -76,7 +76,7 @@
 |Screen Orientation API||||
 |Vibration API|||dom.vibrator.enabled|
 
-|BROWSER ENVIRONMENT|DESCRIPTION|POPULAR SITE|about:config pref|
+|BROWSER ENVIRONMENT|DESCRIPTION|BREAKAGE|about:config pref|
 |---|---|---|---|
 |High Resolution Time Level 2|||dom.event.highrestimestamp.enabled|
 |Navigation Timing||||
