@@ -11,26 +11,26 @@
 |DOM Level 1||||
 |DOM Level 2: Core||||
 |DOM Level 2: Events||||
-|DOM Level 2: HTML||||
-|DOM Level 2: Style||||
+|DOM Level 2: HTML|||Hulu|
+|DOM Level 2: Style||xda-developers||
 |DOM Level 2: Traversal and Range||||
 |DOM Level 3: Core||||
 |DOM Level 3: XPath||||
 |DOM Parsing and Serialization||||
 |execCommand||||
-|Fetch||||
-|File API|||dom.fileHandle.enabled|
+|Fetch||Hulu||
+|File API||YouTube|dom.fileHandle.enabled|
 |HTML||||
 |HTML 5||||
 |HTML 5.1||||
-|HTML: Canvas Element||||
+|HTML: Canvas Element||maps.google.com||
 |HTML: Channel Messaging||||
 |HTML: History Interface||||
 |HTML: Plugins||||
 |Non-Standard||||
 |Pointer Lock||||
 |Scalable Vector Graphics (SVG) 1.1 (Second Edition)|||svg.disabled|
-|Selection API||||
+|Selection API||creating a reddit comment||
 |Selectors API Level 1||||
 |Shadow DOM||||
 |Tracking Preference Expression (DNT)|||privacy.donottrackheader.enabled|
@@ -45,7 +45,7 @@
 |Beacon|||beacon.enabled|
 |HTML: Broadcasting||||
 |HTML: Web Sockets||||
-|HTML: Web Storage|||dom.storage.enabled|
+|HTML: Web Storage||Facebook|dom.storage.enabled|
 |HTML: Web Workers|||dom.workers.enabled|
 |Indexed Database API|||dom.indexedDB.enabled|
 |Service Workers|||dom.serviceWorkers.enabled|
@@ -55,10 +55,10 @@
 |---|---|---|---|
 |Encoding||||
 |Encrypted Media Extensions|||media.eme.enabled|
-|Fullscreen API|||full-screen-api.enabled|
+|Fullscreen API||YouTube|full-screen-api.enabled|
 |Media Capture and Streams||||
 |Media Capture from DOM Elements||||
-|Media Source Extensions|||media.mediasource.enabled|
+|Media Source Extensions||YouTube|media.mediasource.enabled|
 |MediaStream Recording||||
 |Web Audio API|||dom.webaudio.enabled|
 |WebGL Specification|||webgl.disabled|
