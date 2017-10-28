@@ -29,7 +29,7 @@
 |HTML: Plugins||||
 |Non-Standard||||
 |Pointer Lock||||
-|Scalable Vector Graphics (SVG) 1.1 (Second Edition)||||
+|Scalable Vector Graphics (SVG) 1.1 (Second Edition)|||svg.disabled|
 |Selection API||||
 |Selectors API Level 1||||
 |Shadow DOM||||
