@@ -11,7 +11,7 @@
 |DOM Level 1||||
 |DOM Level 2: Core||||
 |DOM Level 2: Events||||
-|DOM Level 2: HTML|||Hulu|
+|DOM Level 2: HTML||Hulu||
 |DOM Level 2: Style||xda-developers||
 |DOM Level 2: Traversal and Range||||
 |DOM Level 3: Core||||
@@ -33,7 +33,7 @@
 |Selection API||creating a reddit comment||
 |Selectors API Level 1||||
 |Shadow DOM||||
-|Tracking Preference Expression (DNT)|||privacy.donottrackheader.enabled|
+|Tracking Preference Expression (DNT)||DuckDuckGo|privacy.donottrackheader.enabled|
 |URL||||
 |W3C DOM4||||
 |Web Cryptography API||||
