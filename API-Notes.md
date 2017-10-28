@@ -1,3 +1,4 @@
+Feel free to fill in the blanks.  I didn't know how to break up some of the stuff in the GENERAL section but I was going for general site layout-type stuff under general but much of the general section is probably deserves better categorization (console API, WEBRTC, Crypto, etc)
 
 |GENERAL|BREAKAGE|about:config pref|
 |---|---|---|
@@ -33,7 +34,7 @@
 |Selection API|creating a reddit comment||
 |Selectors API Level 1|||
 |Shadow DOM|||
-|Tracking Preference Expression (DNT)|DuckDuckGo|privacy.donottrackheader.enabled|
+|Tracking Preference Expression (DNT)|DuckDuckGo honors DNT|privacy.donottrackheader.enabled|
 |URL|||
 |W3C DOM4|||
 |Web Cryptography API|||
@@ -42,13 +43,13 @@
 
 |PERSISTENCE/ACTIVE CONNECTIONS|BREAKAGE|about:config pref|
 |---|---|---|
-|Beacon|||beacon.enabled|
+|Beacon|low risk|beacon.enabled|
 |HTML: Broadcasting|||
 |HTML: Web Sockets|||
 |HTML: Web Storage|Facebook|dom.storage.enabled|
 |HTML: Web Workers||dom.workers.enabled|
 |Indexed Database API||dom.indexedDB.enabled|
-|Service Workers||dom.serviceWorkers.enabled|
+|Service Workers|if you want FB/gmail notifications|dom.serviceWorkers.enabled|
 |Web Notifications||dom.webnotifications.enabled|
 
 |AUDIO/VISUAL/DRM|BREAKAGE|about:config pref|
@@ -66,15 +67,15 @@
 
 |PHYSICAL ENVIRONMENT|BREAKAGE|about:config pref|
 |---|---|---|
-|Ambient Light Sensor API||device.sensors.enabled|
-|Battery Status API||dom.battery.enabled|
-|DeviceOrientation Event Specification|||
-|Gamepad||dom.gamepad.enabled|
-|Geolocation API||geo.enabled|
-|Geometry Interfaces Module Level 1|||
-|Proximity Events|||
-|Screen Orientation API|||
-|Vibration API||dom.vibrator.enabled|
+|Ambient Light Sensor API|low risk|device.sensors.enabled|
+|Battery Status API|low risk|dom.battery.enabled|
+|DeviceOrientation Event Specification|low risk||
+|Gamepad|low risk|dom.gamepad.enabled|
+|Geolocation API|low risk|geo.enabled|
+|Geometry Interfaces Module Level 1|low risk||
+|Proximity Events|low risk||
+|Screen Orientation API|low risk||
+|Vibration API|low risk|dom.vibrator.enabled|
 
 |BROWSER ENVIRONMENT|BREAKAGE|about:config pref|
 |---|---|---|
