@@ -42,7 +42,7 @@
 
 |PERSISTENCE/ACTIVE CONNECTIONS|DESCRIPTION|POPULAR SITE|about:config pref|
 |---|---|---|---|
-|Beacon||||
+|Beacon|||beacon.enabled|
 |HTML: Broadcasting||||
 |HTML: Web Sockets||||
 |HTML: Web Storage||||
@@ -54,27 +54,27 @@
 |AUDIO/VISUAL/DRM|DESCRIPTION|POPULAR SITE|about:config pref|
 |---|---|---|---|
 |Encoding||||
-|Encrypted Media Extensions||||
+|Encrypted Media Extensions|||media.eme.enabled|
 |Fullscreen API||||
 |Media Capture and Streams||||
 |Media Capture from DOM Elements||||
-|Media Source Extensions||||
+|Media Source Extensions|||media.mediasource.enabled|
 |MediaStream Recording||||
-|Web Audio API||||
-|WebGL Specification||||
+|Web Audio API|||dom.webaudio.enabled|
+|WebGL Specification|||webgl.disabled|
 |WebVTT: The Web Video Text Tracks Format||||
 
 |PHYSICAL ENVIRONMENT|DESCRIPTION|POPULAR SITE|about:config pref|
 |---|---|---|---|
-|Ambient Light Sensor API||||
-|Battery Status API||||
+|Ambient Light Sensor API|||device.sensors.enabled|
+|Battery Status API|||dom.battery.enabled|
 |DeviceOrientation Event Specification||||
-|Gamepad||||
-|Geolocation API||||
+|Gamepad|||dom.gamepad.enabled|
+|Geolocation API|||geo.enabled|
 |Geometry Interfaces Module Level 1||||
 |Proximity Events||||
 |Screen Orientation API||||
-|Vibration API||||
+|Vibration API|||dom.vibrator.enabled|
 
 |BROWSER ENVIRONMENT|DESCRIPTION|POPULAR SITE|about:config pref|
 |---|---|---|---|
@@ -83,7 +83,7 @@
 |Page Visibility (Second Edition)||||
 |Performance Timeline||||
 |Performance Timeline Level 2||||
-|Resource Timing||||
+|Resource Timing|||dom.enable_resource_timing|
 |Timing / Performance Detection||||
 |Timing Control for Script-Based Animations||||
 |UI Events Specification||||
