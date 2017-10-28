@@ -19,7 +19,7 @@
 |DOM Parsing and Serialization||||
 |execCommand||||
 |Fetch||||
-|File API||||
+|File API|||dom.fileHandle.enabled|
 |HTML||||
 |HTML 5||||
 |HTML 5.1||||
@@ -33,11 +33,11 @@
 |Selection API||||
 |Selectors API Level 1||||
 |Shadow DOM||||
-|Tracking Preference Expression (DNT)||||
+|Tracking Preference Expression (DNT)|||privacy.donottrackheader.enabled|
 |URL||||
 |W3C DOM4||||
 |Web Cryptography API||||
-|WebRTC 1.0: Real-time Communication Between Browser||||
+|WebRTC 1.0: Real-time Communication Between Browser|||media.peerconnection.enabled|
 |XMLHttpRequest||||
 
 |PERSISTENCE/ACTIVE CONNECTIONS|DESCRIPTION|POPULAR SITE|about:config pref|
@@ -45,24 +45,24 @@
 |Beacon|||beacon.enabled|
 |HTML: Broadcasting||||
 |HTML: Web Sockets||||
-|HTML: Web Storage||||
-|HTML: Web Workers||||
-|Indexed Database API||||
-|Service Workers||||
-|Web Notifications||||
+|HTML: Web Storage|||dom.storage.enabled|
+|HTML: Web Workers|||dom.workers.enabled|
+|Indexed Database API|||dom.indexedDB.enabled|
+|Service Workers|||dom.serviceWorkers.enabled|
+|Web Notifications|||dom.webnotifications.enabled|
 
 |AUDIO/VISUAL/DRM|DESCRIPTION|POPULAR SITE|about:config pref|
 |---|---|---|---|
 |Encoding||||
 |Encrypted Media Extensions|||media.eme.enabled|
-|Fullscreen API||||
+|Fullscreen API|||full-screen-api.enabled|
 |Media Capture and Streams||||
 |Media Capture from DOM Elements||||
 |Media Source Extensions|||media.mediasource.enabled|
 |MediaStream Recording||||
 |Web Audio API|||dom.webaudio.enabled|
 |WebGL Specification|||webgl.disabled|
-|WebVTT: The Web Video Text Tracks Format||||
+|WebVTT: The Web Video Text Tracks Format|||media.webvtt.enabled (old pref)|
 
 |PHYSICAL ENVIRONMENT|DESCRIPTION|POPULAR SITE|about:config pref|
 |---|---|---|---|
@@ -78,7 +78,7 @@
 
 |BROWSER ENVIRONMENT|DESCRIPTION|POPULAR SITE|about:config pref|
 |---|---|---|---|
-|High Resolution Time Level 2||||
+|High Resolution Time Level 2|||dom.event.highrestimestamp.enabled|
 |Navigation Timing||||
 |Page Visibility (Second Edition)||||
 |Performance Timeline||||
