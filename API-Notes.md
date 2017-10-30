@@ -79,7 +79,7 @@ Feel free to fill in the blanks.  I didn't know how to break up some of the stuf
 
 |BROWSER ENVIRONMENT|BREAKAGE|about:config pref|
 |---|---|---|
-|High Resolution Time Level 2||dom.event.highrestimestamp.enabled|
+|High Resolution Time Level 2|smrt-game.com|dom.event.highrestimestamp.enabled|
 |Navigation Timing|||
 |Page Visibility (Second Edition)|||
 |Performance Timeline|||
