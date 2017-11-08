@@ -42,6 +42,7 @@ Feel free to fill in the blanks.  I didn't know how to break up some of the stuf
 |Web Cryptography API|||
 |WebRTC 1.0: Real-time Communication Between Browser||media.peerconnection.enabled|
 |XMLHttpRequest|||
+|Push API|||
 
 |PERSISTENCE/ACTIVE CONNECTIONS|BREAKAGE|about:config pref|
 |---|---|---|
