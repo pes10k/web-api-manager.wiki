@@ -50,7 +50,7 @@ _[Note from developer](https://github.com/snyderp/web-api-manager/issues/13#issu
 |HTML: Broadcasting|||
 |HTML: Web Sockets|||
 |HTML: Web Storage|Facebook|dom.storage.enabled|
-|HTML: Web Workers||dom.workers.enabled|
+|HTML: Web Workers|history.com videos|dom.workers.enabled|
 |Indexed Database API||dom.indexedDB.enabled|
 |Service Workers|if you want FB/gmail notifications|dom.serviceWorkers.enabled|
 |Web Notifications||dom.webnotifications.enabled|
