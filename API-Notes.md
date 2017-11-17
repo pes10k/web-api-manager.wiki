@@ -27,7 +27,7 @@ jawz101- Feel free to fill in the blanks, rearrange, etc.  I didn't know how to 
 |HTML 5|||
 |HTML 5.1|||
 |HTML: Canvas Element|maps.google.com||
-|HTML: Channel Messaging|||
+|HTML: Channel Messaging|facebook notifications button||
 |HTML: History Interface|Hulu.com||
 |HTML: Plugins|||
 |Non-Standard|||
