@@ -21,14 +21,14 @@ jawz101- Feel free to fill in the blanks, rearrange, etc.  I didn't know how to 
 |DOM Level 3: XPath|||
 |DOM Parsing and Serialization|||
 |execCommand|||
-|Fetch|Hulu||
+|Fetch|Hulu.com||
 |File API|YouTube|dom.fileHandle.enabled|
 |HTML|||
 |HTML 5|||
 |HTML 5.1|||
 |HTML: Canvas Element|maps.google.com||
 |HTML: Channel Messaging|||
-|HTML: History Interface|||
+|HTML: History Interface|Hulu.com||
 |HTML: Plugins|||
 |Non-Standard|||
 |Pointer Lock|||
