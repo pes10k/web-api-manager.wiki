@@ -6,7 +6,7 @@ Feel free to fill in the blanks.  I didn't know how to break up some of the stuf
 |---|---|---|
 |Console API|||
 |CSS Conditional Rules Module Level 3|||
-|CSS Font Loading Module Level 3|||
+|CSS Font Loading Module Level 3||layout.css.font-loading-api.enabled|
 |CSS Object Model (CSSOM)|||
 |CSSOM View Module|||
 |Directory Upload|||
@@ -42,7 +42,7 @@ Feel free to fill in the blanks.  I didn't know how to break up some of the stuf
 |Web Cryptography API|||
 |WebRTC 1.0: Real-time Communication Between Browser||media.peerconnection.enabled|
 |XMLHttpRequest|||
-|Push API|Gmail, Google Docs||
+|Push API|Gmail, Google Docs|dom.push.enabled|
 
 |PERSISTENCE/ACTIVE CONNECTIONS|BREAKAGE|about:config pref|
 |---|---|---|
@@ -72,12 +72,12 @@ Feel free to fill in the blanks.  I didn't know how to break up some of the stuf
 |---|---|---|
 |Ambient Light Sensor API|low risk|device.sensors.enabled|
 |Battery Status API|low risk|dom.battery.enabled|
-|DeviceOrientation Event Specification|low risk||
+|DeviceOrientation Event Specification|low risk|device.sensors.enabled?|
 |Gamepad|low risk|dom.gamepad.enabled|
 |Geolocation API|low risk|geo.enabled|
 |Geometry Interfaces Module Level 1|low risk||
-|Proximity Events|low risk||
-|Screen Orientation API|low risk||
+|Proximity Events|low risk|device.sensors.enabled?|
+|Screen Orientation API|low risk|device.sensors.enabled?|
 |Vibration API|low risk|dom.vibrator.enabled|
 
 |BROWSER ENVIRONMENT|BREAKAGE|about:config pref|
