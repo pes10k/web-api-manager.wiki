@@ -14,7 +14,7 @@ jawz101- Feel free to fill in the blanks, rearrange, etc.  I didn't know how to 
 |DOM Level 1|||
 |DOM Level 2: Core|||
 |DOM Level 2: Events|||
-|DOM Level 2: HTML|Hulu||
+|DOM Level 2: HTML|Hulu.com||
 |DOM Level 2: Style|xda-developers||
 |DOM Level 2: Traversal and Range|||
 |DOM Level 3: Core|||
@@ -28,7 +28,7 @@ jawz101- Feel free to fill in the blanks, rearrange, etc.  I didn't know how to 
 |HTML 5.1|||
 |HTML: Canvas Element|maps.google.com||
 |HTML: Channel Messaging|facebook notifications button||
-|HTML: History Interface|Hulu.com||
+|HTML: History Interface|||
 |HTML: Plugins|||
 |Non-Standard|||
 |Pointer Lock|||
