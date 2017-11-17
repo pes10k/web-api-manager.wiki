@@ -32,7 +32,7 @@ Feel free to fill in the blanks.  I didn't know how to break up some of the stuf
 |HTML: Plugins|||
 |Non-Standard|||
 |Pointer Lock|||
-|Scalable Vector Graphics (SVG) 1.1 (Second Edition)||svg.disabled|
+|Scalable Vector Graphics (SVG) 1.1 (Second Edition)|iplists.firehol.org|svg.disabled|
 |Selection API|creating a reddit comment||
 |Selectors API Level 1|||
 |Shadow DOM|||
