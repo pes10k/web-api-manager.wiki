@@ -1,6 +1,6 @@
 jawz101- Feel free to fill in the blanks, rearrange, etc.  I didn't know how to break up some of the stuff in the GENERAL section but I was going for general site layout-type stuff under general but much of the general section is probably deserves better categorization (console API, WEBRTC, Crypto, etc.)
 
-[Note](https://github.com/snyderp/web-api-manager/issues/13#issuecomment-340219805): This add-on's advantage over simply disabling features via about:config prefs is that the web site gets a more graceful response versus completely disabling a web feature that is typically expected in a modern web browser.
+[Note from developer]_(https://github.com/snyderp/web-api-manager/issues/13#issuecomment-340219805): This add-on's advantage over simply disabling features via about:config prefs is that the web site gets a more graceful response versus completely disabling a web feature that is typically expected in a modern web browser._
 
 |GENERAL|BREAKAGE|about:config pref|
 |---|---|---|
