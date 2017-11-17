@@ -19,7 +19,7 @@ _[Note from developer](https://github.com/snyderp/web-api-manager/issues/13#issu
 |DOM Level 2: Traversal and Range|netxinvestor.com||
 |DOM Level 3: Core|||
 |DOM Level 3: XPath|||
-|DOM Parsing and Serialization|||
+|DOM Parsing and Serialization|history.com videos||
 |execCommand|||
 |Fetch|Hulu.com||
 |File API|YouTube|dom.fileHandle.enabled|
