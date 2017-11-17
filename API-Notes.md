@@ -30,7 +30,7 @@ _[Note from developer](https://github.com/snyderp/web-api-manager/issues/13#issu
 |HTML: Channel Messaging|facebook notifications button||
 |HTML: History Interface|||
 |HTML: Plugins|||
-|Non-Standard|||
+|Non-Standard|encountered on a vendor site at work||
 |Pointer Lock|||
 |Scalable Vector Graphics (SVG) 1.1 (Second Edition)|iplists.firehol.org|svg.disabled|
 |Selection API|creating a reddit comment||
