@@ -4,7 +4,7 @@ Useful Page Configurations
 
 Youtube
 ---
-Use aggressive mode, *but enable*  `CSSOM View Module`, `File API`, `Fullscreen API`, `HTML: Web Storage` and `Media Source Extensions` (thanks @jawz101), `DOM Parsing and Serialization`, `High Resolution Time Level 2`, `W3C DOM4`
+Use aggressive mode, *but enable*  `CSSOM View Module`, `File API`, `Fullscreen API`, `HTML: Web Storage` and `Media Source Extensions` (thanks @jawz101), `DOM Parsing and Serialization`, `High Resolution Time Level 2`, `DOM Level 4`
 
 Reddit
 ---
