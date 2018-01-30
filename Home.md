@@ -25,10 +25,12 @@ It makes the video player always show the "pause" button whether the video is pl
 Checking this makes searching on the main page non-functional when pressing enter. Clicking the search button will still work.
 1. `CSS Object Model (CSSOM)`
 Checking this makes the two buttons at the top-right (Youtube apps and Settings) not function. Seeking the video timeline using the mouse is inaccurate.
+1. `execCommand`
+Checking this disables copy commands from the video player's context menu.
 
 Or you can import this rule:
 ```json
-[{"p":"*.youtube.com","s":[2,3,4,6,7,18,24,25,26,29,31,32,33,35,36,38,38,39,44,46,48,50,51,52,55,55,58,60,62,63,67,68,69,72,73,74,75,76,77,78,79,80]}]
+[{"p":"*.youtube.com","s":[2,3,4,6,7,18,25,26,29,31,32,33,35,36,38,38,39,44,46,48,50,51,52,55,55,58,60,62,63,67,68,69,72,73,74,75,76,77,78,79,80]}]
 ```
 
 Reddit
