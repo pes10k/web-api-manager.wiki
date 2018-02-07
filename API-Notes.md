@@ -10,10 +10,10 @@ _[Note from developer](https://github.com/snyderp/web-api-manager/issues/13#issu
 |CSS Object Model (CSSOM)|||
 |CSSOM View Module|||
 |Directory Upload|||
-|DOM|||
-|DOM Level 1|||
-|DOM Level 2: Core|||
-|DOM Level 2: Events|||
+|DOM|*Internet becomes unusable*||
+|DOM Level 1|*Internet becomes unusable*||
+|DOM Level 2: Core|*Internet becomes unusable*||
+|DOM Level 2: Events|*Internet becomes unusable*||
 |DOM Level 2: HTML|Hulu.com||
 |DOM Level 2: Style|xda-developers||
 |DOM Level 2: Traversal and Range|netxinvestor.com||
@@ -23,8 +23,8 @@ _[Note from developer](https://github.com/snyderp/web-api-manager/issues/13#issu
 |execCommand|||
 |Fetch|Hulu.com||
 |File API|YouTube|dom.fileHandle.enabled|
-|HTML|||
-|HTML 5|||
+|HTML|*Internet becomes unusable*||
+|HTML 5|*Internet becomes unusable*||
 |HTML 5.1|||
 |HTML: Canvas Element|maps.google.com||
 |HTML: Channel Messaging|facebook notifications button||
