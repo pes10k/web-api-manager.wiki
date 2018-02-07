@@ -41,7 +41,7 @@ _[Note from developer](https://github.com/snyderp/web-api-manager/issues/13#issu
 |W3C DOM4|||
 |Web Cryptography API|||
 |WebRTC 1.0: Real-time Communication Between Browser||media.peerconnection.enabled|
-|XMLHttpRequest|||
+|XMLHttpRequest|*Internet becomes unusable*||
 
 |PERSISTENCE/ACTIVE CONNECTIONS|BREAKAGE|about:config pref|
 |---|---|---|
