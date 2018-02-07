@@ -4,7 +4,7 @@ _[Note from developer](https://github.com/snyderp/web-api-manager/issues/13#issu
 
 |GENERAL|BREAKAGE|about:config pref|
 |---|---|---|
-|Console API|||
+|Console API|Firefox web console on Facebook||
 |CSS Conditional Rules Module Level 3|||
 |CSS Font Loading Module Level 3||layout.css.font-loading-api.enabled|
 |CSS Object Model (CSSOM)|||
