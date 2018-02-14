@@ -1,5 +1,7 @@
 jawz101- Feel free to fill in the blanks, rearrange, etc.  I didn't know how to break up some of the stuff in the GENERAL section but I was going for general site layout-type stuff under general but much of the general section is probably deserves better categorization (console API, WEBRTC, Crypto, etc.)
 
+Personally, I don't use the per-site policies- too much work and I have a few extensions to manage unbreaking things :/  These are just notes I reference to apply a default block versus the predefined policies - @jawz101
+
 _[Note from developer](https://github.com/snyderp/web-api-manager/issues/13#issuecomment-340219805): This add-on's advantage over simply disabling features via about:config prefs is that the web site gets a more graceful response versus completely disabling a web feature that is typically expected in a modern web browser._
 
 |GENERAL|BREAKAGE|about:config pref|
