@@ -21,7 +21,7 @@ _[Note from developer](https://github.com/snyderp/web-api-manager/issues/13#issu
 |DOM Level 2: Traversal and Range|netxinvestor.com||
 |DOM Level 3: Core|||
 |DOM Level 3: XPath|||
-|DOM Parsing and Serialization|history.com videos||
+|DOM Parsing and Serialization|media playback/subtitles||
 |execCommand|||
 |Fetch|Hulu.com||
 |File API|YouTube|dom.fileHandle.enabled|
@@ -84,13 +84,13 @@ _[Note from developer](https://github.com/snyderp/web-api-manager/issues/13#issu
 
 |BROWSER ENVIRONMENT|BREAKAGE|about:config pref|
 |---|---|---|
-|High Resolution Time Level 2|smrt-game.com|dom.event.highrestimestamp.enabled|
+|High Resolution Time Level 2||dom.event.highrestimestamp.enabled|
 |Navigation Timing|||
 |Page Visibility (Second Edition)|||
 |Performance Timeline|||
 |Performance Timeline Level 2|||
 |Resource Timing||dom.enable_resource_timing|
 |Timing / Performance Detection|||
-|Timing Control for Script-Based Animations|||
+|Timing Control for Script-Based Animations|YouTube controls||
 |UI Events Specification|||
 |User Timing Level 2|||
