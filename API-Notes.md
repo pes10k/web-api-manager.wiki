@@ -33,11 +33,11 @@ _[Note from developer](https://github.com/snyderp/web-api-manager/issues/13#issu
 |HTML: History Interface|||
 |HTML: Plugins|||
 |Non-Standard|encountered on a vendor site at work||
-|Pointer Lock|||
+|Pointer Lock||dom.w3c_pointer_events.enabled?|
 |Scalable Vector Graphics (SVG) 1.1 (Second Edition)|iplists.firehol.org|svg.disabled|
-|Selection API|creating a reddit comment||
+|Selection API|creating a reddit comment|dom.select_events.enabled|
 |Selectors API Level 1|||
-|Shadow DOM|||
+|Shadow DOM||dom.webcomponents.shadowdom.enabled|
 |Tracking Preference Expression (DNT)|DuckDuckGo honors DNT|privacy.donottrackheader.enabled|
 |URL|||
 |W3C DOM4|||
@@ -85,7 +85,7 @@ _[Note from developer](https://github.com/snyderp/web-api-manager/issues/13#issu
 |BROWSER ENVIRONMENT|BREAKAGE|about:config pref|
 |---|---|---|
 |High Resolution Time Level 2||dom.event.highrestimestamp.enabled|
-|Navigation Timing|||
+|Navigation Timing||dom.enable_performance_navigation_timing|
 |Page Visibility (Second Edition)|||
 |Performance Timeline|||
 |Performance Timeline Level 2|||
