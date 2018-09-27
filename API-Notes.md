@@ -72,14 +72,14 @@ _[Note from developer](https://github.com/snyderp/web-api-manager/issues/13#issu
 
 |PHYSICAL ENVIRONMENT|BREAKAGE|about:config pref|
 |---|---|---|
-|Ambient Light Sensor API|low risk|device.sensors.enabled|
+|Ambient Light Sensor API|low risk|device.sensors.ambientLight.enabled|
 |Battery Status API|low risk|dom.battery.enabled|
-|DeviceOrientation Event Specification|low risk|device.sensors.enabled?|
+|DeviceOrientation Event Specification|low risk|device.sensors.motion.enabled?|
 |Gamepad|low risk|dom.gamepad.enabled|
 |Geolocation API|low risk|geo.enabled|
 |Geometry Interfaces Module Level 1|low risk||
-|Proximity Events|low risk|device.sensors.enabled?|
-|Screen Orientation API|low risk|device.sensors.enabled?|
+|Proximity Events|low risk|device.sensors.proximity.enabled|
+|Screen Orientation API|low risk|device.sensors.orientation.enabled?|
 |Vibration API|low risk|dom.vibrator.enabled|
 
 |BROWSER ENVIRONMENT|BREAKAGE|about:config pref|
